@@ -24,11 +24,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fonts-nanum
 
-      - name: Build HTML & PDF with Marp
+      - name: Build HTML with Marp
         uses: docker://marpteam/marp-cli:latest
         with:
-          args: PITCHME.md --no-config-file --allow-local-files -o public/index.html && marp PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
+          args: PITCHME.md --no-config-file --allow-local-files -o public/index.html
 
+      - name: Build PDF with Marp
+        uses: docker://marpteam/marp-cli:latest
+        with:
+          args: PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
+          
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
