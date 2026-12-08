@@ -1,12 +1,20 @@
-name: Build PDF
+name: Deploy PPT & PDF to GitHub Pages
 
 on:
   push:
     branches: [ main, master ]
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 jobs:
-  build-pdf:
+  build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -16,13 +24,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fonts-nanum
 
-      - name: Generate PDF with Marp
+      - name: Build HTML & PDF with Marp
         uses: docker://marpteam/marp-cli:latest
         with:
-          args: PITCHME.md --no-config-file --pdf --allow-local-files -o portfolio.pdf
+          args: PITCHME.md --no-config-file --allow-local-files -o public/index.html && marp PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
 
-      - name: Upload PDF Artifact
-        uses: actions/upload-artifact@v4
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: backend-portfolio-pdf
-          path: portfolio.pdf
+          path: ./public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
