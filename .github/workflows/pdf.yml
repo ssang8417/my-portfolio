@@ -36,10 +36,15 @@ jobs:
         with:
           args: PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
 
+      - name: Package Pages Artifact
+        run: |
+          tar -cvf artifact.tar -C ./public .
+
       - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
-          path: ./public
+          name: github-pages
+          path: artifact.tar
 
       - name: Deploy to GitHub Pages
         id: deployment
