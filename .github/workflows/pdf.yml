@@ -29,12 +29,12 @@ jobs:
       - name: Build HTML with Marp
         uses: docker://marpteam/marp-cli:latest
         with:
-          args: PITCHME.md --no-config-file --allow-local-files -o public/index.html
+          args: PITCHME.md --no-config-file --html --allow-local-files -o public/index.html
 
       - name: Build PDF with Marp
         uses: docker://marpteam/marp-cli:latest
         with:
-          args: PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
+          args: PITCHME.md --no-config-file --html --pdf --allow-local-files -o public/portfolio.pdf
 
       - name: Package Pages Artifact
         run: |
