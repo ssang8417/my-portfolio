@@ -3,18 +3,14 @@ marp: true
 size: 16:9
 paginate: true
 style: |
-  @import url('https://jsdelivr.net');
-
   section {
-    font-family: 'Pretendard', 'NanumGothic', sans-serif;
+    font-family: 'NanumGothic', sans-serif;
     background: linear-gradient(135deg, #0b1120 0%, #111827 100%);
     color: #f1f5f9;
     padding: 48px 64px;
     font-size: 22px;
     line-height: 1.5;
   }
-
-  /* 1페이지 표지 전용 스타일 */
   section.lead {
     display: flex;
     flex-direction: column;
@@ -22,18 +18,14 @@ style: |
     background: radial-gradient(circle at top right, #1e293b 0%, #090d16 70%);
   }
   section.lead h1 {
-    font-size: 2.6em;
+    font-size: 2.5em;
     font-weight: 800;
-    background: linear-gradient(90deg, #38bdf8, #818cf8);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #38bdf8;
     margin-bottom: 10px;
   }
-
-  /* 일반 슬라이드 제목 */
   h2 {
     color: #f8fafc;
-    font-size: 1.55em;
+    font-size: 1.5em;
     font-weight: 700;
     border-bottom: 2px solid #1e293b;
     padding-bottom: 12px;
@@ -53,8 +45,6 @@ style: |
     font-size: 1.05em;
     margin-bottom: 12px;
   }
-
-  /* 인용구 (프로젝트 메타 정보) */
   blockquote {
     background: rgba(30, 41, 59, 0.6);
     border-left: 4px solid #38bdf8;
@@ -64,8 +54,6 @@ style: |
     font-size: 0.85em;
     color: #cbd5e1;
   }
-
-  /* 2단 그리드 및 카드 박스 */
   .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -77,13 +65,10 @@ style: |
     border: 1px solid #334155;
     border-radius: 12px;
     padding: 22px 26px;
-    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
   }
   .card.problem { border-top: 4px solid #f43f5e; }
   .card.solution { border-top: 4px solid #10b981; }
   .card.accent { border-left: 5px solid #38bdf8; }
-
-  /* 기술 스택 배지 */
   .badge {
     display: inline-block;
     background: #1e293b;
@@ -95,16 +80,12 @@ style: |
     font-weight: 600;
     margin: 3px 4px 3px 0;
   }
-
-  /* 성과 비교 테이블 */
   table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 18px;
     font-size: 0.85em;
     background: rgba(15, 23, 42, 0.6);
-    border-radius: 10px;
-    overflow: hidden;
   }
   th {
     background: #1e293b;
@@ -118,8 +99,6 @@ style: |
     padding: 12px 16px;
   }
   .highlight { color: #34d399; font-weight: 700; }
-
-  /* 페이지 번호 스타일 */
   section::after {
     color: #64748b;
     font-size: 0.75em;
@@ -127,7 +106,6 @@ style: |
 ---
 
 <!-- _class: lead -->
-<!-- 1페이지: 표지 -->
 # 홍길동 | Backend Engineer
 ### 대규모 트래픽 환경에서 안정적인 데이터 파이프라인과 서비스를 설계하는 5년 차 백엔드 개발자
 
@@ -144,7 +122,6 @@ style: |
 
 ---
 
-<!-- 2페이지: 경력 요약 및 기술 스택 -->
 ## <span class="tag">PROFILE</span> Career Summary & Tech Stack
 
 <div class="grid">
@@ -174,7 +151,6 @@ style: |
 
 ---
 
-<!-- 3페이지: 핵심 프로젝트 상세 -->
 ## <span class="tag">PROJECT 01</span> 선착순 프로모션 대용량 트래픽 처리 아키텍처 개선
 > **기간:** 2025.04 ~ 2025.08 &nbsp;|&nbsp; **기여도:** 백엔드 설계 및 구현 100% &nbsp;|&nbsp; **사용 기술:** Spring Boot, Redis, Kafka, MySQL
 
