@@ -19,7 +19,7 @@ jobs:
       - name: Generate PDF with Marp
         uses: docker://marpteam/marp-cli:latest
         with:
-          args: PITCHME.md --pdf --allow-local-files -o portfolio.pdf
+          args: PITCHME.md --no-config-file --pdf --allow-local-files -o portfolio.pdf
 
       - name: Upload PDF Artifact
         uses: actions/upload-artifact@v4
