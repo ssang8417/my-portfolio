@@ -1,30 +1,7 @@
 ---
 marp: true
-theme: default
 size: 16:9
 paginate: true
-style: |
-  @import url('https://jsdelivr.net');
-  section {
-    font-family: 'Pretendard', sans-serif;
-    background-color: #0f172a;
-    color: #f8fafc;
-    padding: 50px 60px;
-  }
-  h1 { color: #38bdf8; font-size: 2.2em; margin-bottom: 0.2em; }
-  h2 { color: #38bdf8; border-bottom: 2px solid #1e293b; padding-bottom: 10px; }
-  h3 { color: #94a3b8; }
-  .box {
-    background: #1e293b;
-    border-left: 5px solid #38bdf8;
-    padding: 20px;
-    border-radius: 8px;
-    margin-top: 15px;
-  }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9em; }
-  th { background: #1e293b; color: #38bdf8; padding: 12px; text-align: left; }
-  td { border-bottom: 1px solid #334155; padding: 12px; }
 ---
 
 <!-- 1페이지: 표지 -->
