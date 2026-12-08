@@ -19,10 +19,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Install Korean Fonts
+      - name: Install Korean Fonts & Prepare Directory
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-nanum
+          mkdir -p public
+          chmod 777 public
 
       - name: Build HTML with Marp
         uses: docker://marpteam/marp-cli:latest
@@ -33,7 +35,7 @@ jobs:
         uses: docker://marpteam/marp-cli:latest
         with:
           args: PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
-          
+
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
