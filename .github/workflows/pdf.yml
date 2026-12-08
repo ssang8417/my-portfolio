@@ -1,0 +1,28 @@
+name: Build PDF
+
+on:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Korean Fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-nanum
+
+      - name: Generate PDF with Marp
+        uses: docker://marpteam/marp-cli:latest
+        with:
+          args: PITCHME.md --pdf --allow-local-files -o portfolio.pdf
+
+      - name: Upload PDF Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-portfolio-pdf
+          path: portfolio.pdf
