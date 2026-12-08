@@ -37,7 +37,7 @@ jobs:
           args: PITCHME.md --no-config-file --pdf --allow-local-files -o public/portfolio.pdf
 
       - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
 
