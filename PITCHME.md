@@ -53,7 +53,7 @@ style: |
 
 # IoT 장비 데이터부터<br>생성형 AI 에이전트까지
 
-**플랫폼 개발자** · Java · Python · Kubernetes
+**김상년 · 플랫폼 개발자** · Java · Python · Kubernetes
 
 장비 데이터 수집, 클라우드 SQL 분석, 생성형 AI 실행 환경을 개발해 왔습니다.
 
