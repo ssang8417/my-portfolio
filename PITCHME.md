@@ -61,9 +61,9 @@ style: |
 
 # IoT 장비 데이터부터<br>생성형 AI 에이전트까지
 
-**김상년 · 플랫폼 개발자** · Java · Python · Kubernetes
+**김상년 · 플랫폼 개발·운영** · Java · Python · Kubernetes
 
-장비 데이터 수집, 클라우드 SQL 분석, 생성형 AI 실행 환경을 개발해 왔습니다.
+IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 고객사 유지보수를 담당했습니다.
 
 [PDF 다운로드 ↗](https://ssang8417.github.io/my-portfolio/portfolio.pdf)
 
@@ -71,12 +71,14 @@ style: |
 
 경력 요약
 
-# 플랫폼의 세 가지 실행 환경을 개발했습니다
+# 플랫폼 개발과 운영 경험
 
 | 생성형 AI | 클라우드 데이터 | 산업 IoT |
 | --- | --- | --- |
 | **Fabrix** | **QuickQuery · Data Hub** | **삼성전자 DS · Brightics IoT** |
 | 코드 실행 샌드박스, LLM 오케스트레이션, A2A 에이전트 연동 | SQL 실행 화면, 클라우드 배포, 온프레미스 설치 자동화 | 약 2,000대 장비 연동, 데이터 시각화, 이상 감지 |
+
+> **운영 경험** · DS 서버 관리와 운영 배포, 오스틴 사업장 원격 유지보수, Fabrix 대내외 설치·배포를 담당했습니다.
 
 ---
 
@@ -91,7 +93,7 @@ style: |
 | 2014–2015 | Brightics IoT 1.0·1.5 | 펌웨어 관리 서버, 장비 연동 프로토콜, Java SDK·Open API |
 | 2016–2017 | 삼성증권 · RMS 2.1 | 감사용 부정 징후 조회, 장비 원격 관리 풀스택 개발 |
 | 2017–2021 | 삼성전자 DS · Brightics IoT 3.0 | 약 2,000대 장비 연동, 이상 감지, SaaS와 고객사 지원 |
-| 2022–2023 | Data Hub · QuickQuery | 온프레미스 설치 관리, 클라우드 SQL 분석·배포 |
+| 2022–2023 | Data Hub · QuickQuery | 온프레미스 설치 관리, 쿼리 실행 화면 개발·SCP 배포 |
 | 2024–현재 | Fabrix | 코드 실행 샌드박스, LLM 오케스트레이션, A2A 에이전트 |
 
 ---
@@ -205,7 +207,7 @@ HDFS·YARN·Spark·Hive·Kafka를 패키징해 클러스터 배포, 스케일 �
 
 삼성SDS · 2023.01–11
 
-# QuickQuery · 클라우드 SQL 분석
+# QuickQuery · 쿼리 실행 화면 개발과 SCP 배포
 
 Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 데이터를 대화형 분석할 수 있도록 제공하는 서비스입니다.
 
