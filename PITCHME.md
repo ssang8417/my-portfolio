@@ -247,7 +247,7 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 
 # 대내외 배포와 고객 기술지원
 
-- **설치·배포** — 개발·검증·운영 환경에서 Fabrix 설치와 배포를 수행했습니다. 삼성전자·삼성SDS·관계사 및 외부 고객을 위한 배포와 상품 운영을 지원했습니다.
+- **설치·배포** — 개발·검증·운영 환경에서 Fabrix 설치와 배포를 수행했습니다. **삼성전자 DX부문 전체 임직원이 사용하는 Fabrix를 운영 환경에 배포했습니다.** 삼성SDS·관계사 및 외부 고객을 위한 배포와 상품 운영도 지원했습니다.
 - **사업 지원** — 우리은행과 수출입은행에 기술 지원을 제공하고, 행정안전부 대구 및 본사 원격 환경을 지원했습니다.
 - **개발·실행 환경** — Python, FastAPI, Uvicorn, Gunicorn, Jupyter Notebook, Streamlit, Vue 3, Redis를 사용했습니다.
 - **배포 도구** — Docker, Kubernetes, 컨테이너 레지스트리, YAML, Helm, Argo CD, Git, GitHub Actions, Jenkins, Nexus를 사용했습니다.
