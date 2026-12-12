@@ -50,6 +50,14 @@ style: |
   section.results th:first-child { width: 22%; }
   section.results p:first-child { margin-bottom: 12px; }
   section.results blockquote { font-size: 21px; }
+  section.results.dense table { font-size: 20px; line-height: 1.28; }
+  section.results.dense th, section.results.dense td { padding: 7px 13px; }
+  section.results.dense th:first-child { width: 19%; }
+  section.ds-detail { font-size: 24px; line-height: 1.4; padding-top: 53px; }
+  section.ds-detail h1 { margin-bottom: 18px; }
+  section.ds-detail .ds { gap: 26px; margin-bottom: 16px; }
+  section.ds-detail li + li { margin-top: 8px; }
+  section.ds-detail blockquote { margin-top: 12px; }
   section.history table { font-size: 25px; }
   section.history th:first-child { width: 37%; }
   section.history ul { margin-top: 22px; }
@@ -159,6 +167,8 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 > Java · Spring Boot · AngularJS · iBATIS · Apache HTTP Server · Tomcat · Jira · Marimba
 
 ---
+
+<!-- _class: ds-detail -->
 
 삼성전자 DS · 2017.09–2020.12
 
@@ -278,7 +288,7 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 
 ---
 
-<!-- _class: results -->
+<!-- _class: results dense -->
 
 프로젝트별 주요 성과와 성장 포인트 · 2014–2017
 
