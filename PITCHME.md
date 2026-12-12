@@ -43,6 +43,24 @@ style: |
   .metric { background: #123346; color: ivory; padding: 22px; border-radius: 8px; font-size: 20px; }
   .metric b { display: block; color: #82e3d3; font-size: 50px; }
   .cover a { color: #a3f4e4; }
+  section.project { padding: 42px 62px; font-size: 23px; line-height: 1.4; }
+  section.project h1 { font-size: 43px; margin-bottom: 16px; }
+  section.project p { margin-bottom: 12px; }
+  section.project ul { margin: 8px 0 12px; }
+  section.project li + li { margin-top: 7px; }
+  section.project blockquote { margin: 10px 0 0; padding: 7px 14px; font-size: 18px; }
+  section.project blockquote p { margin: 0; }
+  section.project .flow { margin-top: 10px; }
+  section.project .flow span { padding: 10px 12px; font-size: 20px; }
+  section.project .manager { margin-bottom: 10px; padding: 5px 14px; font-size: 18px; }
+  section.project .ds { margin: 8px 0 12px; }
+  section.project .metric { padding: 12px 18px; }
+  section.project .metric b { font-size: 36px; }
+  .takeaways { margin-top: auto; padding-top: 12px; border-top: 2px solid #92bcb1; font-size: 21px; line-height: 1.42; }
+  section.project .takeaways p { margin: 0 0 8px; }
+  section.project .takeaways p:last-child { margin-bottom: 0; }
+  section.project .takeaways p:first-child { color: #12253b; font-size: inherit; font-weight: 400; letter-spacing: normal; }
+  .takeaways strong { margin-right: 0.55em; }
   section.results { padding: 51px 70px; }
   section.results h1 { margin-bottom: 18px; }
   section.results table { table-layout: fixed; margin: 0; font-size: 22px; line-height: 1.36; }
@@ -114,6 +132,8 @@ IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 
 
 ---
 
+<!-- _class: project -->
+
 삼성SDS · 2014.08–12
 
 # Brightics IoT 1.0 · IoT Home
@@ -125,7 +145,14 @@ IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 
 
 > Java · Netty · Spring · Hibernate · Maven · SVN · Samba
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 펌웨어를 제공해 단말 이슈 해결에 기여했습니다. 초당 수십 건의 다운로드 요청을 재현한 결과로 서버 구성안을 제시했고, 개발한 기능은 부영아파트 시범 적용에 포함됐습니다.</p>
+<p><strong>성장 포인트</strong> Netty 요청 처리 구조를 학습해 실제 단말과 연결했습니다. 기능 구현부터 서버 배포까지 맡으며, 성능 문제는 실제 요청을 재현하고 측정한 뒤 판단하는 습관을 갖게 됐습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS · 2015.01–12
 
@@ -139,7 +166,14 @@ IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 
 
 > Java · Netty · Spring · Hibernate · PostgreSQL · Maven · Git
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> Java SDK와 Open API를 제공해 단말 개발자가 공통 연동 기능을 활용하도록 했습니다. 도어락 개발 부서·제품팀·연구소와 규격을 맞추고 Brightics IoT 제품 출시에 기여했습니다.</p>
+<p><strong>성장 포인트</strong> 여러 부서가 함께 사용하는 기능의 인터페이스와 검증 기준을 합의했습니다. 품질·보안·오픈소스 검증을 거쳐 개별 모듈을 하나의 제품으로 통합하는 과정을 익혔습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성증권 · 2016.05–08
 
@@ -152,7 +186,14 @@ IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 
 
 > Java · JEUS · Oracle Database · miPlatform
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 약 10개의 감사 시나리오를 Oracle SQL 조회 조건으로 구체화하고, 감사 담당자가 직접 결과를 확인할 수 있는 화면을 삼성증권 운영 환경에 적용했습니다.</p>
+<p><strong>성장 포인트</strong> 금융 현업과 업무 용어와 판단 기준을 먼저 확인하는 방법을 배웠습니다. 보안 환경과 운영 데이터베이스 부하를 고려하며 기존 시스템에 변경을 적용한 경험을 쌓았습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS · 2016.12–2017.02
 
@@ -166,9 +207,14 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 
 > Java · Spring Boot · AngularJS · iBATIS · Apache HTTP Server · Tomcat · Jira · Marimba
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> AJ네트웍스에는 렌탈 장비 위치 조회를, 미주 법인에는 키오스크 원격 관리 기능을 제공했습니다. 당시 구축한 개발·배포 환경은 이후 삼성전자 DS IoT 사업에 활용했습니다.</p>
+<p><strong>성장 포인트</strong> 고객 요구를 검토하며 제품 기본 기능, SI 개발 범위, 제품팀 개선 사항을 구분하는 역량을 쌓았습니다. 기획·CX·개발·테스트 조직과 함께 구현 범위와 일정을 조율했습니다.</p>
+</div>
+
 ---
 
-<!-- _class: ds-detail -->
+<!-- _class: project -->
 
 삼성전자 DS · 2017.09–2020.12
 
@@ -182,7 +228,14 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 
 > Java · Spring Boot · Angular 4 · amCharts · ECharts · Apache Ignite · Oracle Database
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 약 2,000대 규모의 설비 연동 사업에서 관리 화면을 개발했습니다. 수십만 건의 설비 데이터를 차트로 보여주고 담당자가 감지된 이상 정보를 확인하도록 구현했습니다.</p>
+<p><strong>성장 포인트</strong> 장비 업체와 연동 규격을 조율하고 단말 전송, 플랫폼 수신·저장, 화면 조회로 구간을 나누어 이슈의 원인을 파악했습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성전자 DS · 2017.09–2020.12
 
@@ -195,7 +248,14 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 
 > 설비 데이터 → 룰 기반 이상 감지 → DS 시스템 알림 → 장비 확인·조치
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 설비 감시와 이상 알림을 DS 시스템에 연결하고 운영 배포를 수행했습니다. 사업은 3년 연속 계약이 연장됐으며, 구축 사례는 삼성SDS 기술대전 대상을 받았습니다.</p>
+<p><strong>성장 포인트</strong> 고객과 배포 계획을 조율해 적용 후 동작까지 확인하는 절차를 익혔습니다. 국내 반도체 현장과 오스틴 사업장을 지원하며 본사·현장 간 기술 협의와 원격 대응 역량을 키웠습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS · 2021.02–12
 
@@ -207,7 +267,14 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 
 > Java · Spring · Angular 8 · PostgreSQL · Webpack · Jenkins · Git
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> MyTrial 출시를 지원하고, 번들 최적화로 화면 로딩 성능을 약 30% 개선했습니다. 삼성SDS Brightics IoT는 Gartner Magic Quadrant와 Forrester Wave의 산업용 IoT 평가에 등재됐습니다.</p>
+<p><strong>성장 포인트</strong> 외부 사용자의 첫 사용 흐름을 고려해 화면 안내를 적용했습니다. 교통·건설·금융 고객의 이슈를 지원하며 현장 설정으로 해결할 문제와 제품에서 개선할 부분을 판단하는 역량을 쌓았습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS · 2022.03–12
 
@@ -221,7 +288,14 @@ HDFS·YARN·Spark·Hive·Kafka를 패키징해 클러스터 배포, 스케일 �
 
 > Java · Spring · iBATIS · Vue 3 · Docker · Kubernetes · YAML · Jenkins · Git
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 온프레미스 고객 환경에서 라이선스 관리와 제품 설치·업데이트·삭제가 가능하도록 구현했습니다. 베트남 개발센터와 협업한 화면 결과물을 서비스에 반영했습니다.</p>
+<p><strong>성장 포인트</strong> 여러 오픈소스 서비스의 설치 순서, 버전과 공통 인증을 함께 보는 관점을 익혔습니다. 해외 개발 인력과는 기대 동작과 검토 기준을 화면 단위로 공유했습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS · 2023.01–11
 
@@ -235,7 +309,14 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 
 > Java · Spring · Trino · Docker · Kubernetes · Helm · Redis · YAML · Jenkins · Git
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 사용자가 SQL을 입력하고 실행한 뒤 결과를 확인하는 화면을 완성했습니다. 개발 환경 구성과 테스트를 거쳐 Samsung Cloud Platform에 서비스를 배포했습니다.</p>
+<p><strong>성장 포인트</strong> Docker·Kubernetes 기반 클라우드 서비스 출시 절차를 익혔습니다. 인도 기획 인력과 화면의 기대 동작을 조율했고, 실무 경험을 체계화하기 위해 AWS·SCP 관련 자격을 취득했습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS Fabrix · 2024.01–현재
 
@@ -248,7 +329,14 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 - **실행 인프라** — Kubernetes Pod 생명주기를 직접 제어하고, Notebook 모듈의 오토스케일링과 리소스 관리를 담당하는 서버를 개발했습니다.
 - **결과물** — 파일·데이터를 받아 차트 이미지를 생성하고, 가공 데이터를 파일로 만들어 다운로드할 수 있도록 구현했습니다.
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 실제 코드를 실행해 초기 모델이 일관되게 처리하기 어려웠던 계산과 파일 가공을 지원했습니다. 사용자가 결과를 차트나 파일로 받아 후속 업무에 활용할 수 있도록 했습니다.</p>
+<p><strong>성장 포인트</strong> 실행 API, Kubernetes 리소스 관리, 결과 제공을 함께 구현했습니다. 문제가 생기면 요청, 실행 환경, 반환 결과를 나누어 점검하는 방법을 익혔습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS Fabrix · 2024.01–현재
 
@@ -259,7 +347,14 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 - **코드 기반 에이전트** — Google ADK를 패키징하고 A2A 표준으로 Fabrix와 연동했습니다. 직접 작성한 에이전트를 실제 환경에 배포해 사용할 수 있도록 구현했습니다.
 - **도구 통합** — 이미지 분석·생성, 코드 실행, 일반 질의, MCP, Knowledge를 에이전트에서 함께 이용하도록 개발했습니다.
 
+<div class="takeaways">
+<p><strong>주요 성과</strong> 질문 의도에 맞는 처리 경로를 연결하고, 코드로 작성한 에이전트를 A2A로 연동해 실제 환경에 배포할 수 있게 했습니다. Langfuse로 실행 과정을 살펴볼 수 있게 했습니다.</p>
+<p><strong>성장 포인트</strong> 모델 연동과 도구 실행을 단계별로 확인하면서, 응답에 문제가 생겼을 때 어디에서 원인을 찾아야 하는지 판단하는 역량을 쌓았습니다.</p>
+</div>
+
 ---
+
+<!-- _class: project -->
 
 삼성SDS Fabrix · 2024.01–현재
 
@@ -269,6 +364,11 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 - **사업 지원** — 우리은행과 수출입은행에 기술 지원을 제공하고, 행정안전부 대구 및 본사 원격 환경을 지원했습니다.
 - **개발·실행 환경** — Python, FastAPI, Uvicorn, Gunicorn, Jupyter Notebook, Streamlit, Vue 3, Redis를 사용했습니다.
 - **배포 도구** — Docker, Kubernetes, 컨테이너 레지스트리, YAML, Helm, Argo CD, Git, GitHub Actions, Jenkins, Nexus를 사용했습니다.
+
+<div class="takeaways">
+<p><strong>주요 성과</strong> 삼성전자 DX부문 전체 임직원이 사용하는 Fabrix를 운영 환경에 배포했습니다. 삼성SDS는 Fabrix를 포함한 AI 사업 성과로 2026년 국가품질혁신상 AI 부문 대통령표창을 받았습니다.</p>
+<p><strong>성장 포인트</strong> 금융·공공·관계사별 설치 환경을 사전에 점검하고 배포 후 기능을 확인했습니다. 메모리나 기능 이슈 발생 시 재현 조건을 파악해 환경 점검과 기능 수정 등 필요한 조치를 판단했습니다.</p>
+</div>
 
 ---
 
@@ -285,50 +385,6 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 | ![w:58 h:58 Docker](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg) | ![w:58 h:58 Spring](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/spring/spring-original.svg) | ![w:58 h:58 Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jupyter/jupyter-original.svg) | ![w:58 h:58 PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg) |
 
 **김상년** · [웹 포트폴리오 ↗](https://ssang8417.github.io/my-portfolio/) · [로고 출처 Devicon](https://devicon.dev/)
-
----
-
-<!-- _class: results dense -->
-
-프로젝트별 주요 성과와 성장 포인트 · 2014–2017
-
-# 제품 개발에서 고객사 구축까지
-
-| 프로젝트 | 주요 성과 | 성장 포인트 |
-| --- | --- | --- |
-| **Brightics IoT 1.0** | 펌웨어와 이미지 전송 기능을 구현했습니다. 초당 수십 건의 요청을 재현해 서버 구성을 제안했고, 담당 기능이 부영아파트 시범 적용에 포함됐습니다. | Netty 요청 처리부터 단말 연동, 성능 검증, 서버 배포까지 경험했습니다. |
-| **Brightics IoT 1.5** | 단말 연동용 Java SDK와 Open API를 제공했습니다. 도어락 개발 부서·제품팀·연구소와 연동 규격을 맞추고 제품 출시에 기여했습니다. | 여러 조직과 인터페이스를 합의하고, 통합 품질·보안·오픈소스 검증을 진행하는 방법을 익혔습니다. |
-| **삼성증권** | 약 10개 감사 시나리오의 Oracle SQL 프로시저와 조회 화면을 개발해 고객사 운영 환경에 적용했습니다. | 현업의 판단 기준을 데이터 조건으로 구체화하고 금융권 보안과 운영 DB 부하를 고려해 기능을 적용했습니다. |
-| **RMS 2.1** | AJ네트웍스 렌탈 장비 위치 조회와 미주 법인 키오스크 원격 관리를 구현했습니다. 개발·배포 환경을 이후 DS 사업에 활용했습니다. | 고객 요구에서 SI 개발 범위와 제품 개선 범위를 구분하고, 기획·CX·개발·테스트 조직과 협업했습니다. |
-
----
-
-<!-- _class: results -->
-
-프로젝트별 주요 성과와 성장 포인트 · 2017–2022
-
-# 대규모 설비 운영과 제품 고도화
-
-| 프로젝트 | 주요 성과 | 성장 포인트 |
-| --- | --- | --- |
-| **삼성전자 DS IoT** | 약 2,000대 설비 연동 사업에서 이상 감지·알림 기능과 운영 배포를 맡았습니다. 사업은 3년 연속 계약이 연장됐고, 구축 사례는 삼성SDS 기술대전 대상을 받았습니다. | 시스템 아키텍처부터 운영까지 담당했습니다. 장비·플랫폼·화면으로 점검 범위를 나누고 고객·본사·단말 업체와 해결을 조율했습니다. |
-| **Brightics IoT 3.0** | 번들 최적화로 화면 로딩 성능을 약 30% 개선했습니다. 체험 서비스 출시와 교통·건설·금융 고객 기술지원을 수행했습니다. | 사용자가 첫 화면에서 기능을 찾는 과정까지 고려하고, 고객 환경에서 해결할 문제와 제품 개선 사항을 구분했습니다. |
-| **Data Hub·DSC** | 온프레미스 라이선스와 설치·업데이트·삭제 기능을 제공했습니다. 베트남 개발센터의 화면 개발 결과물을 서비스에 반영했습니다. | 여러 서비스의 설치·배포와 인증 구조를 이해하고, 해외 개발 인력에게 화면별 기대 동작과 검토 기준을 전달하는 역량을 쌓았습니다. |
-
----
-
-<!-- _class: results -->
-
-프로젝트별 주요 성과와 성장 포인트 · 2023–현재
-
-# 클라우드 서비스 출시와 생성형 AI 적용
-
-| 프로젝트 | 주요 성과 | 성장 포인트 |
-| --- | --- | --- |
-| **QuickQuery** | SQL 편집기와 쿼리 실행·결과 조회 화면을 개발하고 Samsung Cloud Platform에 배포했습니다. | Docker·Kubernetes 기반 서비스 출시 경험을 쌓았습니다. 인도 기획 인력과 화면의 기대 동작을 합의하고 AWS·SCP 관련 자격을 취득했습니다. |
-| **Fabrix** | 코드 인터프리터와 A2A 에이전트 연동을 개발하고 삼성전자 DX부문 전체 임직원이 사용하는 Fabrix를 운영 환경에 배포했습니다. | 금융·공공·관계사별 설치 조건을 확인하고, 메모리나 기능 문제가 발생하면 실행 단계별로 원인을 좁혀 필요한 조치를 판단했습니다. |
-
-> 삼성SDS는 Fabrix를 포함한 AI 사업 성과를 인정받아 2026년 국가품질혁신상 AI 부문 대통령표창을 받았습니다.
 
 ---
 
