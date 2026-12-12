@@ -43,6 +43,16 @@ style: |
   .metric { background: #123346; color: ivory; padding: 22px; border-radius: 8px; font-size: 20px; }
   .metric b { display: block; color: #82e3d3; font-size: 50px; }
   .cover a { color: #a3f4e4; }
+  section.results { padding: 51px 70px; }
+  section.results h1 { margin-bottom: 18px; }
+  section.results table { table-layout: fixed; margin: 0; font-size: 22px; line-height: 1.36; }
+  section.results th, section.results td { padding: 12px 14px; }
+  section.results th:first-child { width: 22%; }
+  section.results p:first-child { margin-bottom: 12px; }
+  section.results blockquote { font-size: 21px; }
+  section.history table { font-size: 25px; }
+  section.history th:first-child { width: 37%; }
+  section.history ul { margin-top: 22px; }
   section.compact table { font-size: 21px; }
   section.cover {
     justify-content: center;
@@ -265,3 +275,64 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 | ![w:58 h:58 Docker](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg) | ![w:58 h:58 Spring](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/spring/spring-original.svg) | ![w:58 h:58 Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jupyter/jupyter-original.svg) | ![w:58 h:58 PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg) |
 
 **김상년** · [웹 포트폴리오 ↗](https://ssang8417.github.io/my-portfolio/) · [로고 출처 Devicon](https://devicon.dev/)
+
+---
+
+<!-- _class: results -->
+
+프로젝트별 주요 성과와 성장 포인트 · 2014–2017
+
+# 제품 개발에서 고객사 구축까지
+
+| 프로젝트 | 주요 성과 | 성장 포인트 |
+| --- | --- | --- |
+| **Brightics IoT 1.0** | 펌웨어와 이미지 전송 기능을 구현했습니다. 초당 수십 건의 요청을 재현해 서버 구성을 제안했고, 담당 기능이 부영아파트 시범 적용에 포함됐습니다. | Netty 요청 처리부터 단말 연동, 성능 검증, 서버 배포까지 경험했습니다. |
+| **Brightics IoT 1.5** | 단말 연동용 Java SDK와 Open API를 제공했습니다. 도어락 개발 부서·제품팀·연구소와 연동 규격을 맞추고 제품 출시에 기여했습니다. | 여러 조직과 인터페이스를 합의하고, 통합 품질·보안·오픈소스 검증을 진행하는 방법을 익혔습니다. |
+| **삼성증권** | 약 10개 감사 시나리오의 Oracle SQL 프로시저와 조회 화면을 개발해 고객사 운영 환경에 적용했습니다. | 현업의 판단 기준을 데이터 조건으로 구체화하고 금융권 보안과 운영 DB 부하를 고려해 기능을 적용했습니다. |
+| **RMS 2.1** | AJ네트웍스 렌탈 장비 위치 조회와 미주 법인 키오스크 원격 관리를 구현했습니다. 개발·배포 환경을 이후 DS 사업에 활용했습니다. | 고객 요구에서 SI 개발 범위와 제품 개선 범위를 구분하고, 기획·CX·개발·테스트 조직과 협업했습니다. |
+
+---
+
+<!-- _class: results -->
+
+프로젝트별 주요 성과와 성장 포인트 · 2017–2022
+
+# 대규모 설비 운영과 제품 고도화
+
+| 프로젝트 | 주요 성과 | 성장 포인트 |
+| --- | --- | --- |
+| **삼성전자 DS IoT** | 약 2,000대 설비 연동 사업에서 이상 감지·알림 기능과 운영 배포를 맡았습니다. 사업은 3년 연속 계약이 연장됐고, 구축 사례는 삼성SDS 기술대전 대상을 받았습니다. | 시스템 아키텍처부터 운영까지 담당했습니다. 장비·플랫폼·화면으로 점검 범위를 나누고 고객·본사·단말 업체와 해결을 조율했습니다. |
+| **Brightics IoT 3.0** | 번들 최적화로 화면 로딩 성능을 약 30% 개선했습니다. 체험 서비스 출시와 교통·건설·금융 고객 기술지원을 수행했습니다. | 사용자가 첫 화면에서 기능을 찾는 과정까지 고려하고, 고객 환경에서 해결할 문제와 제품 개선 사항을 구분했습니다. |
+| **Data Hub·DSC** | 온프레미스 라이선스와 설치·업데이트·삭제 기능을 제공했습니다. 베트남 개발센터의 화면 개발 결과물을 서비스에 반영했습니다. | 여러 서비스의 설치·배포와 인증 구조를 이해하고, 해외 개발 인력에게 화면별 기대 동작과 검토 기준을 전달하는 역량을 쌓았습니다. |
+
+---
+
+<!-- _class: results -->
+
+프로젝트별 주요 성과와 성장 포인트 · 2023–현재
+
+# 클라우드 서비스 출시와 생성형 AI 적용
+
+| 프로젝트 | 주요 성과 | 성장 포인트 |
+| --- | --- | --- |
+| **QuickQuery** | SQL 편집기와 쿼리 실행·결과 조회 화면을 개발하고 Samsung Cloud Platform에 배포했습니다. | Docker·Kubernetes 기반 서비스 출시 경험을 쌓았습니다. 인도 기획 인력과 화면의 기대 동작을 합의하고 AWS·SCP 관련 자격을 취득했습니다. |
+| **Fabrix** | 코드 인터프리터와 A2A 에이전트 연동을 개발하고 삼성전자 DX부문 전체 임직원이 사용하는 Fabrix를 운영 환경에 배포했습니다. | 금융·공공·관계사별 설치 조건을 확인하고, 메모리나 기능 문제가 발생하면 실행 단계별로 원인을 좁혀 필요한 조치를 판단했습니다. |
+
+> 삼성SDS는 Fabrix를 포함한 AI 사업 성과를 인정받아 2026년 국가품질혁신상 AI 부문 대통령표창을 받았습니다.
+
+---
+
+<!-- _class: results history -->
+
+김상년 · 플랫폼 개발·운영
+
+# 직급 이력과 학력
+
+| 기간 | 직급 |
+| --- | --- |
+| **2014–2016** | 사원 (CL2) |
+| **2017–2020** | 대리 (CL2) |
+| **2021–현재** | 과정 (CL3) |
+
+- **숭실대학교** · 2007.03–2014.02
+- **삼성SDS 공채 합격** · 2013년
