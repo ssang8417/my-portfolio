@@ -65,8 +65,6 @@ style: |
 
 IoT·데이터·생성형 AI 플랫폼을 개발하고, 운영 환경 배포와 고객사 유지보수를 담당했습니다.
 
-[PDF 다운로드 ↗](https://ssang8417.github.io/my-portfolio/portfolio.pdf)
-
 ---
 
 경력 요약
