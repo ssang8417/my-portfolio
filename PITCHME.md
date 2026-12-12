@@ -35,6 +35,14 @@ style: |
   section.logos th { text-align: center; }
   section.logos td { padding: 23px 12px; }
   section.logos img { display: block; margin: 0 auto; }
+  .flow { display: flex; gap: 12px; align-items: center; margin: 24px 0 0; }
+  .flow span { background: #123346; color: ivory; padding: 16px 14px; border-radius: 8px; font-size: 23px; text-align: center; flex: 1; }
+  .flow b { color: #117b72; }
+  .manager { margin: 0 0 20px 48%; padding: 10px 18px; border-left: 4px solid #15998b; color: #075d58; background: #e3efe9; font-size: 21px; }
+  .ds { display: grid; grid-template-columns: 32% 1fr; gap: 36px; align-items: center; margin: 16px 0 28px; }
+  .metric { background: #123346; color: ivory; padding: 22px; border-radius: 8px; font-size: 20px; }
+  .metric b { display: block; color: #82e3d3; font-size: 50px; }
+  .cover a { color: #a3f4e4; }
   section.compact table { font-size: 21px; }
   section.cover {
     justify-content: center;
@@ -56,6 +64,8 @@ style: |
 **김상년 · 플랫폼 개발자** · Java · Python · Kubernetes
 
 장비 데이터 수집, 클라우드 SQL 분석, 생성형 AI 실행 환경을 개발해 왔습니다.
+
+[PDF 다운로드 ↗](https://ssang8417.github.io/my-portfolio/portfolio.pdf)
 
 ---
 
@@ -144,9 +154,9 @@ Brightics IoT 2.0–2.5 기반 원격 관리 서비스에서 풀스택 개발을
 
 # SmartFoup · 반도체 설비 데이터 연동
 
-실시간 데이터 적재와 룰 기반 이상 감지, 펌웨어 업그레이드, 단말 제어를 제공하는 DS IoT 표준 플랫폼 구축에 참여했습니다.
+<div class="ds"><div class="metric">플랫폼 연동 장비 규모<b>약 2,000대</b></div><div><strong>직접 구현한 이상 감지 기능</strong><br>슬라이딩 윈도우로 설비 데이터를 감시하고, 이상이 감지되면 DS 시스템에 알림을 보내 담당자가 장비를 확인할 수 있도록 했습니다.</div></div>
 
-- **장비 연동** — Smart Foup, OHT, BURN16, 습도·먼지 무게 감지 장비 등 약 2,000대 장비 연동과 데이터 적재를 지원했습니다.
+- **장비 연동** — Smart Foup, OHT, BURN16, 습도·먼지 무게 감지 장비 등 장비 연동과 데이터 적재를 지원했습니다. 플랫폼은 펌웨어 업그레이드와 단말 제어도 제공합니다.
 - **풀스택 개발** — SmartFoup 장비 관리와 MDS 전체 단말 관리 서비스를 개발했습니다. Angular 4 화면에서 amCharts와 ECharts로 수십만 건을 시각화했습니다.
 - **이상 데이터 조회** — 별도 테이블에 저장된 이상 정보를 차트에서 확인할 수 있도록 ECharts를 튜닝했습니다.
 
@@ -211,11 +221,12 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 
 # 코드 인터프리터 · 실행 환경과 결과 제공
 
+<div class="flow"><span>파일·코드 입력</span><b>→</b><span>Open API 요청</span><b>→</b><span>Jupyter 실행</span><b>→</b><span>차트·파일 반환</span></div>
+<div class="manager">↑ <b>직접 개발한 관리 서버</b><br>Pod 생명주기 · 리소스 · 오토스케일링 관리</div>
+
 - **API와 샌드박스** — Open API로 코드를 받아 Jupyter Notebook 샌드박스에서 실행하고 결과를 반환하는 플러그인을 개발했습니다.
 - **실행 인프라** — Kubernetes Pod 생명주기를 직접 제어하고, Notebook 모듈의 오토스케일링과 리소스 관리를 담당하는 서버를 개발했습니다.
 - **결과물** — 파일·데이터를 받아 차트 이미지를 생성하고, 가공 데이터를 파일로 만들어 다운로드할 수 있도록 구현했습니다.
-
-> 코드 실행 요청 → Jupyter 샌드박스 → 실행 결과 · 차트 이미지 · 파일
 
 ---
 
@@ -253,4 +264,4 @@ Trino를 패키징해 Samsung Cloud Platform(SCP)에서 표준 SQL로 대용량 
 | **Docker** | **Spring** | **Jupyter** | **PostgreSQL** |
 | ![w:58 h:58 Docker](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg) | ![w:58 h:58 Spring](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/spring/spring-original.svg) | ![w:58 h:58 Jupyter](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jupyter/jupyter-original.svg) | ![w:58 h:58 PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg) |
 
-**김상년** · [GitHub / ssang8417](https://github.com/ssang8417) · [로고 출처 Devicon](https://devicon.dev/)
+**김상년** · [웹 포트폴리오 ↗](https://ssang8417.github.io/my-portfolio/) · [로고 출처 Devicon](https://devicon.dev/)
