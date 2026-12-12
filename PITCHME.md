@@ -1,178 +1,143 @@
 ---
 marp: true
+theme: default
 size: 16:9
 paginate: true
+lang: ko
+title: 플랫폼 개발 포트폴리오
 style: |
   section {
-    font-family: 'NanumGothic', sans-serif;
-    background: linear-gradient(135deg, #0b1120 0%, #111827 100%);
-    color: #f1f5f9;
-    padding: 48px 64px;
-    font-size: 22px;
-    line-height: 1.5;
+    background: #f8f5ec;
+    color: #12253b;
+    font-family: 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    font-size: 26px;
+    line-height: 1.48;
+    padding: 68px 76px;
+    justify-content: flex-start;
+    word-break: keep-all;
   }
-  section.lead {
-    display: flex;
-    flex-direction: column;
+  section::after { color: #47686c; right: 76px; bottom: 36px; }
+  h1 { color: #102237; font-size: 49px; line-height: 1.2; margin: 0 0 30px; letter-spacing: -0.045em; }
+  p { margin: 0 0 20px; }
+  p:first-child { color: #08736d; font-weight: 750; font-size: 20px; letter-spacing: 0.07em; }
+  strong, a { color: #08675f; }
+  li + li { margin-top: 13px; }
+  blockquote { margin: 24px 0 0; border-left: 5px solid #15998b; background: #e4f1eb; padding: 13px 22px; color: #153e43; }
+  blockquote p { margin: 0; }
+  table { width: 100%; display: table; font-size: 23px; }
+  table th, table td { border: 1px solid #c7d9d3; padding: 13px 16px; vertical-align: top; }
+  table thead th { color: #fffdf2; background: #126962; text-align: left; }
+  table tbody tr:nth-child(odd) { background: #fffdf6; }
+  table tbody tr:nth-child(even) { background: #edf2e9; }
+  section.compact table { font-size: 21px; }
+  section.cover {
     justify-content: center;
-    background: radial-gradient(circle at top right, #1e293b 0%, #090d16 70%);
+    color: #e9f1ed;
+    background: radial-gradient(ellipse at 95% 10%, #155552 0%, transparent 52%), linear-gradient(135deg, #081426, #132c43);
   }
-  section.lead h1 {
-    font-size: 2.5em;
-    font-weight: 800;
-    color: #38bdf8;
-    margin-bottom: 10px;
-  }
-  h2 {
-    color: #f8fafc;
-    font-size: 1.5em;
-    font-weight: 700;
-    border-bottom: 2px solid #1e293b;
-    padding-bottom: 12px;
-    margin-bottom: 20px;
-  }
-  h2 span.tag {
-    font-size: 0.55em;
-    background: #0284c7;
-    color: #fff;
-    padding: 4px 12px;
-    border-radius: 20px;
-    vertical-align: middle;
-    margin-right: 10px;
-  }
-  h3 {
-    color: #38bdf8;
-    font-size: 1.05em;
-    margin-bottom: 12px;
-  }
-  blockquote {
-    background: rgba(30, 41, 59, 0.6);
-    border-left: 4px solid #38bdf8;
-    padding: 10px 18px;
-    margin: 0 0 18px 0;
-    border-radius: 0 8px 8px 0;
-    font-size: 0.85em;
-    color: #cbd5e1;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    margin-top: 10px;
-  }
-  .card {
-    background: rgba(30, 41, 59, 0.75);
-    border: 1px solid #334155;
-    border-radius: 12px;
-    padding: 22px 26px;
-  }
-  .card.problem { border-top: 4px solid #f43f5e; }
-  .card.solution { border-top: 4px solid #10b981; }
-  .card.accent { border-left: 5px solid #38bdf8; }
-  .badge {
-    display: inline-block;
-    background: #1e293b;
-    border: 1px solid #38bdf8;
-    color: #38bdf8;
-    padding: 3px 10px;
-    border-radius: 6px;
-    font-size: 0.78em;
-    font-weight: 600;
-    margin: 3px 4px 3px 0;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 18px;
-    font-size: 0.85em;
-    background: rgba(15, 23, 42, 0.6);
-  }
-  th {
-    background: #1e293b;
-    color: #38bdf8;
-    padding: 12px 16px;
-    text-align: left;
-    font-weight: 700;
-  }
-  td {
-    border-bottom: 1px solid #1e293b;
-    padding: 12px 16px;
-  }
-  .highlight { color: #34d399; font-weight: 700; }
-  section::after {
-    color: #64748b;
-    font-size: 0.75em;
-  }
+  section.cover h1 { color: #fff9e9; font-size: 70px; margin-bottom: 32px; }
+  section.cover p:first-child, section.cover strong { color: #78dec9; }
+  section.cover p:last-child { font-size: 23px; color: #c5d6db; }
 ---
 
-<!-- _class: lead -->
-# 홍길동 | Backend Engineer
-### 대규모 트래픽 환경에서 안정적인 데이터 파이프라인과 서비스를 설계하는 5년 차 백엔드 개발자
+<!-- _class: cover -->
+<!-- _paginate: false -->
 
-<div class="card accent" style="margin-top: 24px;">
-  <strong>Core Competencies</strong><br>
-  대용량 트래픽 최적화 &nbsp;·&nbsp; 결제/정산 도메인 &nbsp;·&nbsp; MSA 전환 및 장애 대응
-</div>
+플랫폼 개발 포트폴리오
 
-<br>
+# IoT 장비 데이터부터<br>생성형 AI 에이전트까지
 
-- **Email:** hong.dev@example.com
-- **GitHub:** https://github.com
-- **Tech Blog:** https://velog.io
+**플랫폼 개발자** · Java · Python · Kubernetes
+
+장비 데이터 수집, 클라우드 SQL 분석, 생성형 AI 실행 환경을 개발해 왔습니다.
 
 ---
 
-## <span class="tag">PROFILE</span> Career Summary & Tech Stack
+경력 요약
 
-<div class="grid">
-  <div class="card">
-    <h3>🏢 Work Experience</h3>
-    <ul>
-      <li><strong>(주)OO테크</strong> <span style="color:#94a3b8; font-size:0.85em;">(2023.03 ~ 현재)</span><br>커머스 플랫폼팀 / 시니어 백엔드 엔지니어</li>
-      <li style="margin-top:14px;"><strong>(주)△△소프트</strong> <span style="color:#94a3b8; font-size:0.85em;">(2021.01 ~ 2023.02)</span><br>페이먼츠개발팀 / 백엔드 엔지니어</li>
-    </ul>
-  </div>
-  <div class="card">
-    <h3>🛠️ Core Tech Stack</h3>
-    <p style="margin-bottom:6px; font-size:0.85em; color:#94a3b8;">Backend & Language</p>
-    <div>
-      <span class="badge">Java 17</span><span class="badge">Kotlin</span><span class="badge">Spring Boot</span><span class="badge">JPA / QueryDSL</span>
-    </div>
-    <p style="margin:12px 0 6px 0; font-size:0.85em; color:#94a3b8;">Data & Messaging</p>
-    <div>
-      <span class="badge">MySQL</span><span class="badge">Redis</span><span class="badge">Apache Kafka</span>
-    </div>
-    <p style="margin:12px 0 6px 0; font-size:0.85em; color:#94a3b8;">Infra & DevOps</p>
-    <div>
-      <span class="badge">AWS (EKS, RDS)</span><span class="badge">Docker</span><span class="badge">GitHub Actions</span>
-    </div>
-  </div>
-</div>
+# 플랫폼의 세 가지 실행 환경을 개발했습니다
+
+| 생성형 AI | 클라우드 데이터 | 산업 IoT |
+| --- | --- | --- |
+| **Fabrix** | **QuickQuery · Data Hub** | **삼성전자 DS · Brightics IoT** |
+| 코드 실행 샌드박스, LLM 오케스트레이션, A2A 에이전트 연동 | SQL 실행 화면, 클라우드 배포, 온프레미스 설치 자동화 | 약 2,000대 장비 연동, 데이터 시각화, 이상 감지 |
 
 ---
 
-## <span class="tag">PROJECT 01</span> 선착순 프로모션 대용량 트래픽 처리 아키텍처 개선
-> **기간:** 2025.04 ~ 2025.08 &nbsp;|&nbsp; **기여도:** 백엔드 설계 및 구현 100% &nbsp;|&nbsp; **사용 기술:** Spring Boot, Redis, Kafka, MySQL
+삼성SDS Fabrix · 2024.01–현재
 
-<div class="grid">
-  <div class="card problem">
-    <h3 style="color:#fb7185;">🚨 Problem (문제 상황)</h3>
-    <ul style="font-size:0.9em;">
-      <li>이벤트 오픈 시점 초당 <strong>15,000 TPS</strong> 유입으로 DB 커넥션 풀 고갈</li>
-      <li>중복 쿠폰 발급(Race Condition) 및 응답 지연(평균 3.4s) 발생</li>
-    </ul>
-  </div>
-  <div class="card solution">
-    <h3 style="color:#34d399;">💡 Solution (기술적 의사결정)</h3>
-    <ul style="font-size:0.9em;">
-      <li><strong>Redis Lua Script</strong> 기반 원자적 재고 차감으로 락 경합 최소화</li>
-      <li><strong>Kafka 비동기 이벤트 발행</strong>으로 DB Write 부하 분산</li>
-    </ul>
-  </div>
-</div>
+# AI가 코드를 실행하고 결과를 돌려주는 환경
 
-| 측정 지표 | 개선 전 (Before) | 개선 후 (After) | 비고 |
-| :--- | :--- | :--- | :--- |
-| **평균 API 응답 속도** | 3,400 ms | <span class="highlight">145 ms</span> | **약 95% 단축** |
-| **DB CPU 사용률** | 98% (장애 유발) | <span class="highlight">32%</span> | 안정적 운영 확보 |
-| **데이터 정합성 오류** | 0.4% 초과 발급 | <span class="highlight">0% (완벽 제어)</span> | 분산 락 + Lua 적용 |
+Fabrix에서 Open API로 코드를 실행하고 결과를 받을 수 있도록 **Jupyter Notebook 기반 샌드박스**를 개발했습니다.
+
+- **실행 환경** — Kubernetes Pod의 생명주기를 제어하고, Notebook의 오토스케일링과 리소스를 관리하는 서버를 개발했습니다.
+- **결과 제공** — 업로드한 파일과 데이터를 처리해 차트 이미지를 생성하고, 가공한 데이터를 다운로드할 수 있도록 구현했습니다.
+
+> 코드 실행 요청 → Jupyter 샌드박스 → 실행 결과 · 차트 · 파일
+
+---
+
+삼성SDS Fabrix · 2024.01–현재
+
+# 사용자 질문을 에이전트와 도구로 연결
+
+- **오케스트레이션** — LangChain과 LangGraph를 활용해 질문 의도를 분류하고 후속 처리 경로로 분배하는 기능을 개발했습니다.
+- **에이전트 연동** — Google ADK 기반 에이전트를 코드로 작성하고 배포할 수 있도록 구성했습니다. A2A 표준으로 Fabrix에 연결해 이미지 분석·생성, 코드 실행, MCP, 지식 검색 기능을 연계했습니다.
+- **검증과 운영** — 프롬프트 및 모델 연동 테스트 기능을 개발하고, Langfuse 기반 모니터링과 개발·검증·운영 환경 배포를 담당했습니다.
+
+---
+
+클라우드 데이터 플랫폼
+
+# SQL 분석 화면부터 서비스 설치·배포까지
+
+| QuickQuery · 2023.01–11 | Data Hub · Data Service Console · 2022.03–12 |
+| --- | --- |
+| **Trino 기반 대화형 SQL 분석 서비스** | **Hadoop 생태계 기반 데이터 플랫폼** |
+| SQL 편집기와 쿼리 실행·결과 조회 화면 개발 | 온프레미스 라이선스 관리와 설치 패키지의 프로비저닝·업데이트·삭제 기능 개발 |
+| 개발 환경 구성, 테스트, Samsung Cloud Platform 배포 | Brightics Ops·Flow·Wrangler의 Kubernetes 배포 지원 |
+
+---
+
+삼성전자 DS · SmartFoup · 2017.09–2020.12
+
+# 약 2,000대 장비 연동과 이상 감지
+
+Smart Foup, OHT, 습도 감지 장비 등을 Brightics IoT와 연동하는 프로젝트에서 장비 관리 화면, 이상 감지 로직, 운영 배포를 담당했습니다.
+
+- **시각화** — Angular와 ECharts로 수십만 건의 데이터를 시각화하고, 차트에서 이상 정보를 확인할 수 있도록 구현했습니다.
+- **이상 감지** — 슬라이딩 윈도우 방식으로 데이터를 추적하고, 이상 감지 시 DS 시스템에 알림을 전송하도록 구현했습니다.
+- **운영** — 개발·검증·운영 환경을 관리하고, 미국 오스틴 사업장의 Brightics IoT 설치를 지원했습니다.
+
+> 장비 데이터 수집 → 슬라이딩 윈도우 감시 → 이상 감지 → DS 시스템 알림
+
+---
+
+<!-- _class: compact -->
+
+Brightics IoT와 초기 프로젝트
+
+# IoT 플랫폼을 개발하고 고객 현장에 적용
+
+| 기간 | 프로젝트 | 담당 업무 |
+| --- | --- | --- |
+| 2021.02–12 | Brightics IoT 3.0 | 대외 SaaS 오픈, Webpack 번들 최적화, 서울 지하철·부산 EDC 기술 지원 |
+| 2016.12–2017.02 | RMS 2.1 | Open API 기반 원격 장비 관리 서비스와 지도 화면 개발 |
+| 2016.05–08 | 삼성증권 부정 징후 시스템 | 사내 감사용 Oracle SQL 프로시저와 조회 화면 개발 |
+| 2015.01–12 | Brightics IoT 1.5 | MQTT·WebSocket·TCP 장비 연동, Java SDK와 Open API 개발 |
+| 2014.08–12 | Brightics IoT 1.0 | Netty 기반 파일 전송·펌웨어 관리 서버 개발, Samba 스토리지 구축 |
+
+---
+
+기술과 연락처
+
+# 기술 스택
+
+| 영역 | 프로젝트에서 사용한 기술 |
+| --- | --- |
+| 백엔드 | Java, Spring Boot, Netty, Python, FastAPI |
+| 클라우드·배포 | Kubernetes, Docker, Helm, Argo CD, Jenkins |
+| AI·데이터 | LangChain, LangGraph, Langfuse, Google ADK, A2A, Trino |
+| 프런트엔드·시각화 | Angular, Vue, ECharts |
+
+**GitHub** · [github.com/ssang8417](https://github.com/ssang8417)
